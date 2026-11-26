@@ -1,7 +1,8 @@
 # brand-icons
 
-Canonical brand icon browser with category and keyword search, four color variants,
-SVG downloads, and transparent PNG exports at 1x, 2x, 4x, and 8x native resolution.
+Canonical brand icon browser with category and keyword search, four color variants
+(Light color, Light monochrome, Dark color, and Dark monochrome), SVG downloads,
+and transparent PNG exports at 1x, 2x, 4x, and 8x native resolution.
 
 ## Development
 
