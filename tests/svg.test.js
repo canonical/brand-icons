@@ -25,7 +25,7 @@ test('all variants preserve geometry and apply the expected paints', async () =>
 });
 
 test('every metadata entry exists and supports all four variants', async () => {
-  const metadata = JSON.parse(await readFile(new URL('../metadata.json', import.meta.url), 'utf8'));
+  const metadata = JSON.parse(await readFile(new URL('../src/metadata.json', import.meta.url), 'utf8'));
   const ids = new Set();
   for (const icon of metadata.icons) {
     assert.ok(!ids.has(icon.id), `Duplicate ID: ${icon.id}`);

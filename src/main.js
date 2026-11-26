@@ -1,4 +1,4 @@
-import metadata from '../metadata.json';
+import metadata from './metadata.json';
 import { createVariant, variants, renderPng } from './svg.js';
 
 const sources = import.meta.glob('../icons/final/**/*.svg', { query: '?raw', import: 'default', eager: true });
