@@ -1,0 +1,2572 @@
+{
+  "icons": [
+    {
+      "id": "people-admin",
+      "title": "admin",
+      "category": "people",
+      "filename": "icons/final/people/admin.svg",
+      "keywords": [
+        "admin",
+        "administrator",
+        "person",
+        "badge",
+        "user",
+        "access",
+        "permissions"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-alliances",
+      "title": "alliances",
+      "category": "people",
+      "filename": "icons/final/people/alliances.svg",
+      "keywords": [
+        "alliances",
+        "partnership",
+        "handshake",
+        "collaboration",
+        "people",
+        "connect",
+        "relationship"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-collaboration",
+      "title": "collaboration",
+      "category": "people",
+      "filename": "icons/final/people/collaboration.svg",
+      "keywords": [
+        "collaboration",
+        "team",
+        "lightbulb",
+        "idea",
+        "people",
+        "together",
+        "creative"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-consulting",
+      "title": "consulting",
+      "category": "people",
+      "filename": "icons/final/people/consulting.svg",
+      "keywords": [
+        "consulting",
+        "person",
+        "speech bubble",
+        "chart",
+        "advice",
+        "strategy",
+        "presentation"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-design",
+      "title": "design",
+      "category": "people",
+      "filename": "icons/final/people/design.svg",
+      "keywords": [
+        "design",
+        "pen",
+        "marker",
+        "creative",
+        "drawing",
+        "UI",
+        "art"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-discussion",
+      "title": "discussion",
+      "category": "people",
+      "filename": "icons/final/people/discussion.svg",
+      "keywords": [
+        "discussion",
+        "speech bubbles",
+        "conversation",
+        "chat",
+        "talk",
+        "message",
+        "text"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-executive",
+      "title": "executive",
+      "category": "people",
+      "filename": "icons/final/people/executive.svg",
+      "keywords": [
+        "executive",
+        "person",
+        "seats",
+        "chairs",
+        "leadership",
+        "management",
+        "corporate"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-human-resources",
+      "title": "human resources",
+      "category": "people",
+      "filename": "icons/final/people/human-resources.svg",
+      "keywords": [
+        "human resources",
+        "HR",
+        "team",
+        "group",
+        "people",
+        "employees",
+        "workforce"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-marketing",
+      "title": "marketing",
+      "category": "people",
+      "filename": "icons/final/people/marketing.svg",
+      "keywords": [
+        "marketing",
+        "chat bubble",
+        "cursor",
+        "message",
+        "campaign",
+        "communication",
+        "outreach"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-sales",
+      "title": "sales",
+      "category": "people",
+      "filename": "icons/final/people/sales.svg",
+      "keywords": [
+        "sales",
+        "chart",
+        "trend",
+        "growth",
+        "revenue",
+        "upward",
+        "performance"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-users-3",
+      "title": "three users",
+      "category": "people",
+      "filename": "icons/final/people/users-3.svg",
+      "keywords": [
+        "users",
+        "team",
+        "three people",
+        "group",
+        "community",
+        "collaboration",
+        "accounts"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-users-2",
+      "title": "two users",
+      "category": "people",
+      "filename": "icons/final/people/users-2.svg",
+      "keywords": [
+        "users",
+        "team",
+        "two people",
+        "duo",
+        "group",
+        "collaboration",
+        "accounts"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "people-user",
+      "title": "user",
+      "category": "people",
+      "filename": "icons/final/people/user.svg",
+      "keywords": [
+        "user",
+        "person",
+        "account",
+        "profile",
+        "silhouette",
+        "human",
+        "individual"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-encryption",
+      "title": "encryption",
+      "category": "security",
+      "filename": "icons/final/security/encryption.svg",
+      "keywords": [
+        "encryption",
+        "padlock",
+        "keyhole",
+        "secure",
+        "private",
+        "cryptography",
+        "lock"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-key",
+      "title": "key",
+      "category": "security",
+      "filename": "icons/final/security/key.svg",
+      "keywords": [
+        "key",
+        "security",
+        "access",
+        "lock",
+        "authentication",
+        "credentials",
+        "unlock"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-lock",
+      "title": "lock",
+      "category": "security",
+      "filename": "icons/final/security/lock.svg",
+      "keywords": [
+        "lock",
+        "padlock",
+        "secure",
+        "protection",
+        "security",
+        "private",
+        "access"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-node-lock",
+      "title": "node lock",
+      "category": "security",
+      "filename": "icons/final/security/node-lock.svg",
+      "keywords": [
+        "node",
+        "lock",
+        "network",
+        "secure",
+        "endpoint",
+        "access control",
+        "protection"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-security",
+      "title": "security",
+      "category": "security",
+      "filename": "icons/final/security/security.svg",
+      "keywords": [
+        "security",
+        "shield",
+        "checkmark",
+        "protection",
+        "verified",
+        "safe",
+        "defended"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-shield-15years",
+      "title": "shield 15 years",
+      "category": "security",
+      "filename": "icons/final/security/shield-15years.svg",
+      "keywords": [
+        "shield",
+        "15 years",
+        "support",
+        "commitment",
+        "LTS",
+        "long-term",
+        "milestone"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-shield-15years-rotated",
+      "title": "shield 15 years rotated",
+      "category": "security",
+      "filename": "icons/final/security/shield-15years-rotated.svg",
+      "keywords": [
+        "shield",
+        "15 years",
+        "support",
+        "rotated",
+        "LTS",
+        "long-term",
+        "angled"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-shield-with-caution",
+      "title": "shield with caution",
+      "category": "security",
+      "filename": "icons/final/security/shield-with-caution.svg",
+      "keywords": [
+        "shield",
+        "caution",
+        "security",
+        "warning",
+        "alert",
+        "risk",
+        "vulnerability"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "security-shield-check-rotated",
+      "title": "shield with check rotated",
+      "category": "security",
+      "filename": "icons/final/security/shield-check-rotated.svg",
+      "keywords": [
+        "shield",
+        "checkmark",
+        "rotated",
+        "protection",
+        "verified",
+        "secure",
+        "angled"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-shield-lock",
+      "title": "shield with lock",
+      "category": "security",
+      "filename": "icons/final/security/shield-lock.svg",
+      "keywords": [
+        "shield",
+        "lock",
+        "padlock",
+        "protection",
+        "secure",
+        "defended",
+        "encrypted"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "security-maintenance",
+      "title": "security maintenance",
+      "category": "security",
+      "filename": "icons/final/security/security-maintenance.svg",
+      "keywords": [
+        "security",
+        "maintenance",
+        "shield",
+        "wrench",
+        "protection",
+        "repair",
+        "upkeep",
+        "defend",
+        "service"
+      ],
+      "created_at": "2026-08-20"
+    },
+    {
+      "id": "network-bluetooth",
+      "title": "bluetooth",
+      "category": "network",
+      "filename": "icons/final/network/bluetooth.svg",
+      "keywords": [
+        "bluetooth",
+        "wireless",
+        "connectivity",
+        "pairing",
+        "network",
+        "short-range",
+        "signal"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "network-hub",
+      "title": "hub",
+      "category": "network",
+      "filename": "icons/final/network/hub.svg",
+      "keywords": [
+        "hub",
+        "network",
+        "spoke",
+        "central",
+        "connected",
+        "topology",
+        "nodes"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "network-network",
+      "title": "network",
+      "category": "network",
+      "filename": "icons/final/network/network.svg",
+      "keywords": [
+        "network",
+        "globe",
+        "internet",
+        "node",
+        "connected",
+        "global",
+        "infrastructure"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "network-networking",
+      "title": "networking",
+      "category": "network",
+      "filename": "icons/final/network/networking.svg",
+      "keywords": [
+        "networking",
+        "node",
+        "connected",
+        "infrastructure",
+        "topology",
+        "endpoint",
+        "link"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "network-wireless",
+      "title": "wireless",
+      "category": "network",
+      "filename": "icons/final/network/wireless.svg",
+      "keywords": [
+        "wireless",
+        "WiFi",
+        "signal",
+        "arc",
+        "connectivity",
+        "radio",
+        "network"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "network-wwan",
+      "title": "wwan",
+      "category": "network",
+      "filename": "icons/final/network/wwan.svg",
+      "keywords": [
+        "WWAN",
+        "wireless",
+        "wide area",
+        "signal",
+        "cellular",
+        "connectivity",
+        "mobile network"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "analytics-app-data",
+      "title": "app data",
+      "category": "analytics",
+      "filename": "icons/final/analytics/app-data.svg",
+      "keywords": [
+        "monitor",
+        "bar chart",
+        "trend",
+        "data",
+        "application",
+        "metrics",
+        "dashboard"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "analytics-bar-chart-check",
+      "title": "bar chart with check",
+      "category": "analytics",
+      "filename": "icons/final/analytics/bar-chart-check.svg",
+      "keywords": [
+        "bar chart",
+        "graph",
+        "analytics",
+        "checkmark",
+        "magnifying glass",
+        "verify",
+        "data"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "analytics-bar-chart-question",
+      "title": "bar chart with question",
+      "category": "analytics",
+      "filename": "icons/final/analytics/bar-chart-question.svg",
+      "keywords": [
+        "bar chart",
+        "graph",
+        "analytics",
+        "question mark",
+        "magnifying glass",
+        "investigate",
+        "unknown"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "analytics-line-chart-check",
+      "title": "line chart with check",
+      "category": "analytics",
+      "filename": "icons/final/analytics/line-chart-check.svg",
+      "keywords": [
+        "line chart",
+        "trend",
+        "analytics",
+        "checkmark",
+        "magnifying glass",
+        "verify",
+        "graph"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "analytics-line-chart-question",
+      "title": "line chart with question",
+      "category": "analytics",
+      "filename": "icons/final/analytics/line-chart-question.svg",
+      "keywords": [
+        "line chart",
+        "trend",
+        "analytics",
+        "question mark",
+        "magnifying glass",
+        "investigate",
+        "unknown"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-ai",
+      "title": "ai",
+      "category": "DevOps",
+      "filename": "icons/final/devops/ai.svg",
+      "keywords": [
+        "AI",
+        "neural network",
+        "machine learning",
+        "nodes",
+        "artificial intelligence",
+        "brain",
+        "connected"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-backup-boot-paths",
+      "title": "backup boot paths",
+      "category": "DevOps",
+      "filename": "icons/final/devops/backup-boot-paths.svg",
+      "keywords": [
+        "backup",
+        "boot",
+        "paths",
+        "circular",
+        "recovery",
+        "rings",
+        "redundancy"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-blueprint",
+      "title": "blueprint",
+      "category": "DevOps",
+      "filename": "icons/final/devops/blueprint.svg",
+      "keywords": [
+        "blueprint",
+        "document",
+        "gear",
+        "design",
+        "technical",
+        "specification",
+        "plan"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-cluster",
+      "title": "cluster",
+      "category": "DevOps",
+      "filename": "icons/final/devops/cluster.svg",
+      "keywords": [
+        "cluster",
+        "nodes",
+        "network",
+        "connected",
+        "topology",
+        "kubernetes",
+        "distributed"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-composable",
+      "title": "composable",
+      "category": "DevOps",
+      "filename": "icons/final/devops/composable.svg",
+      "keywords": [
+        "composable",
+        "container",
+        "cloud",
+        "modular",
+        "flexible",
+        "combine",
+        "assembly"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-container",
+      "title": "container",
+      "category": "DevOps",
+      "filename": "icons/final/devops/container.svg",
+      "keywords": [
+        "container",
+        "docker",
+        "package",
+        "box",
+        "isolated",
+        "application",
+        "deployment"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-containers",
+      "title": "containers",
+      "category": "DevOps",
+      "filename": "icons/final/devops/containers.svg",
+      "keywords": [
+        "containers",
+        "docker",
+        "multiple",
+        "stack",
+        "orchestration",
+        "kubernetes",
+        "packaging"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-deployment",
+      "title": "deployment",
+      "category": "DevOps",
+      "filename": "icons/final/devops/deployment.svg",
+      "keywords": [
+        "deployment",
+        "gear",
+        "settings",
+        "configure",
+        "nodes",
+        "release",
+        "automation"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-dev-to-production",
+      "title": "dev to production",
+      "category": "DevOps",
+      "filename": "icons/final/devops/dev-to-production.svg",
+      "keywords": [
+        "dev to production",
+        "pipeline",
+        "ci/cd",
+        "deployment",
+        "release",
+        "workflow",
+        "promotion"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "devops-distribution",
+      "title": "distribution",
+      "category": "DevOps",
+      "filename": "icons/final/devops/distribution.svg",
+      "keywords": [
+        "distribution",
+        "container",
+        "arrows",
+        "spread",
+        "delivery",
+        "package",
+        "ship"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-fragmentation",
+      "title": "fragmentation",
+      "category": "DevOps",
+      "filename": "icons/final/devops/fragmentation.svg",
+      "keywords": [
+        "fragmentation",
+        "split",
+        "dividing",
+        "document",
+        "chat",
+        "separated",
+        "broken"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-integration",
+      "title": "integration",
+      "category": "DevOps",
+      "filename": "icons/final/devops/integration.svg",
+      "keywords": [
+        "integration",
+        "connect",
+        "document",
+        "chat",
+        "cycle",
+        "combine",
+        "unify"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-interoperability",
+      "title": "interoperability",
+      "category": "DevOps",
+      "filename": "icons/final/devops/interoperability.svg",
+      "keywords": [
+        "interoperability",
+        "cloud",
+        "gear",
+        "compatible",
+        "cross-platform",
+        "settings",
+        "integrate"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-kernel",
+      "title": "kernel",
+      "category": "DevOps",
+      "filename": "icons/final/devops/kernel.svg",
+      "keywords": [
+        "kernel",
+        "globe",
+        "core",
+        "operating system",
+        "linux",
+        "system",
+        "foundation"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-package-layered",
+      "title": "layered package",
+      "category": "DevOps",
+      "filename": "icons/final/devops/package-layered.svg",
+      "keywords": [
+        "package",
+        "layered",
+        "stack",
+        "layers",
+        "container",
+        "versioned",
+        "tiered"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-livepatching",
+      "title": "live patching",
+      "category": "DevOps",
+      "filename": "icons/final/devops/livepatching.svg",
+      "keywords": [
+        "livepatching",
+        "patch",
+        "checkmark",
+        "cycle",
+        "update",
+        "security",
+        "zero-downtime"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-maintenance-caution",
+      "title": "maintenance caution",
+      "category": "DevOps",
+      "filename": "icons/final/devops/maintenance-caution.svg",
+      "keywords": [
+        "maintenance",
+        "caution",
+        "warning",
+        "repair",
+        "service",
+        "upkeep",
+        "alert"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "devops-module",
+      "title": "module",
+      "category": "DevOps",
+      "filename": "icons/final/devops/module.svg",
+      "keywords": [
+        "module",
+        "component",
+        "modular",
+        "building block",
+        "cube",
+        "unit",
+        "composable",
+        "plugin"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "devops-package-multiple",
+      "title": "multiple packages",
+      "category": "DevOps",
+      "filename": "icons/final/devops/package-multiple.svg",
+      "keywords": [
+        "packages",
+        "multiple",
+        "boxes",
+        "bundle",
+        "collection",
+        "distribution",
+        "deploy"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-operations",
+      "title": "operations",
+      "category": "DevOps",
+      "filename": "icons/final/devops/operations.svg",
+      "keywords": [
+        "operations",
+        "cycle",
+        "refresh",
+        "gear",
+        "settings",
+        "automation",
+        "process"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-package",
+      "title": "package",
+      "category": "DevOps",
+      "filename": "icons/final/devops/package.svg",
+      "keywords": [
+        "package",
+        "container",
+        "box",
+        "software",
+        "bundle",
+        "distribution",
+        "release"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-patching",
+      "title": "patching",
+      "category": "DevOps",
+      "filename": "icons/final/devops/patching.svg",
+      "keywords": [
+        "patching",
+        "update",
+        "cycle",
+        "slider",
+        "security",
+        "maintenance",
+        "fix"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-python",
+      "title": "python",
+      "category": "DevOps",
+      "filename": "icons/final/devops/python.svg",
+      "keywords": [
+        "python",
+        "snake",
+        "programming",
+        "language",
+        "developer",
+        "script",
+        "code"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-regression-test",
+      "title": "regression test",
+      "category": "DevOps",
+      "filename": "icons/final/devops/regression-test.svg",
+      "keywords": [
+        "regression",
+        "test",
+        "qa",
+        "testing",
+        "validation",
+        "quality",
+        "check"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "devops-scale-up",
+      "title": "scale up",
+      "category": "DevOps",
+      "filename": "icons/final/devops/scale-up.svg",
+      "keywords": [
+        "scale up",
+        "expand",
+        "grow",
+        "box",
+        "arrows",
+        "capacity",
+        "infrastructure"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-screen-code",
+      "title": "screen with code",
+      "category": "DevOps",
+      "filename": "icons/final/devops/screen-code.svg",
+      "keywords": [
+        "monitor",
+        "code",
+        "developer",
+        "screen",
+        "brackets",
+        "programming",
+        "desktop"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-self-healing",
+      "title": "self healing",
+      "category": "DevOps",
+      "filename": "icons/final/devops/self-healing.svg",
+      "keywords": [
+        "self-healing",
+        "recovery",
+        "cycle",
+        "plus",
+        "resilience",
+        "auto-repair",
+        "circular"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-snap",
+      "title": "snap",
+      "category": "DevOps",
+      "filename": "icons/final/devops/snap.svg",
+      "keywords": [
+        "snap",
+        "package",
+        "nested",
+        "container",
+        "confined",
+        "linux",
+        "canonical"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-space",
+      "title": "space",
+      "category": "DevOps",
+      "filename": "icons/final/devops/space.svg",
+      "keywords": [
+        "space",
+        "orbital",
+        "molecule",
+        "scientific",
+        "physics",
+        "diagram",
+        "atoms"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-storage-image",
+      "title": "storage image",
+      "category": "DevOps",
+      "filename": "icons/final/devops/storage-image.svg",
+      "keywords": [
+        "storage",
+        "image",
+        "container",
+        "disk",
+        "snapshot",
+        "box",
+        "archive"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-storage-node",
+      "title": "storage node",
+      "category": "DevOps",
+      "filename": "icons/final/devops/storage-node.svg",
+      "keywords": [
+        "storage",
+        "node",
+        "container",
+        "connected",
+        "network",
+        "box",
+        "endpoint"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-storage-object",
+      "title": "storage object",
+      "category": "DevOps",
+      "filename": "icons/final/devops/storage-object.svg",
+      "keywords": [
+        "storage",
+        "object",
+        "container",
+        "bucket",
+        "box",
+        "data",
+        "blob"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-target",
+      "title": "target",
+      "category": "DevOps",
+      "filename": "icons/final/devops/target.svg",
+      "keywords": [
+        "target",
+        "goal",
+        "crosshair",
+        "aim",
+        "precision",
+        "box",
+        "objective"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "devops-timely-fix",
+      "title": "timely fix",
+      "category": "DevOps",
+      "filename": "icons/final/devops/timely-fix.svg",
+      "keywords": [
+        "timely",
+        "fix",
+        "repair",
+        "clock",
+        "quick",
+        "maintenance",
+        "patch",
+        "time"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "document-book-search",
+      "title": "book search",
+      "category": "document",
+      "filename": "icons/final/document/book-search.svg",
+      "keywords": [
+        "book",
+        "search",
+        "learning",
+        "magnifying glass",
+        "education",
+        "knowledge",
+        "research"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "document-clipboard",
+      "title": "clipboard",
+      "category": "document",
+      "filename": "icons/final/document/clipboard.svg",
+      "keywords": [
+        "clipboard",
+        "checklist",
+        "task",
+        "checkmark",
+        "complete",
+        "document",
+        "to-do"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "document-clipboard-with-caution",
+      "title": "clipboard with caution",
+      "category": "document",
+      "filename": "icons/final/document/clipboard-with-caution.svg",
+      "keywords": [
+        "clipboard",
+        "caution",
+        "warning",
+        "document",
+        "checklist",
+        "alert",
+        "task"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "document-document",
+      "title": "document",
+      "category": "document",
+      "filename": "icons/final/document/document.svg",
+      "keywords": [
+        "document",
+        "file",
+        "page",
+        "text",
+        "lines",
+        "paper",
+        "content"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "document-document-management",
+      "title": "document management",
+      "category": "document",
+      "filename": "icons/final/document/document-management.svg",
+      "keywords": [
+        "document",
+        "management",
+        "settings",
+        "gear",
+        "configure",
+        "file",
+        "administration"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "document-document-search",
+      "title": "document search",
+      "category": "document",
+      "filename": "icons/final/document/document-search.svg",
+      "keywords": [
+        "document",
+        "search",
+        "magnifying glass",
+        "find",
+        "query",
+        "file",
+        "lookup"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "document-documents",
+      "title": "documents",
+      "category": "document",
+      "filename": "icons/final/document/documents.svg",
+      "keywords": [
+        "documents",
+        "files",
+        "multiple",
+        "pages",
+        "stack",
+        "archive",
+        "collection"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "media-audio",
+      "title": "audio",
+      "category": "media",
+      "filename": "icons/final/media/audio.svg",
+      "keywords": [
+        "audio",
+        "speaker",
+        "sound",
+        "wave",
+        "media",
+        "volume",
+        "broadcast"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "media-camera",
+      "title": "camera",
+      "category": "media",
+      "filename": "icons/final/media/camera.svg",
+      "keywords": [
+        "camera",
+        "photo",
+        "photography",
+        "lens",
+        "capture",
+        "picture",
+        "media"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "media-game",
+      "title": "game",
+      "category": "media",
+      "filename": "icons/final/media/game.svg",
+      "keywords": [
+        "game",
+        "gaming",
+        "controller",
+        "gamepad",
+        "play",
+        "entertainment",
+        "console"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "media-microphone",
+      "title": "microphone",
+      "category": "media",
+      "filename": "icons/final/media/microphone.svg",
+      "keywords": [
+        "microphone",
+        "mic",
+        "audio",
+        "recording",
+        "voice",
+        "sound",
+        "podcast",
+        "dictation"
+      ],
+      "created_at": "2026-11-17"
+    },
+    {
+      "id": "media-photography",
+      "title": "photography",
+      "category": "media",
+      "filename": "icons/final/media/photography.svg",
+      "keywords": [
+        "photography",
+        "camera",
+        "photo",
+        "image",
+        "landscape",
+        "media",
+        "capture"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "media-video",
+      "title": "video",
+      "category": "media",
+      "filename": "icons/final/media/video.svg",
+      "keywords": [
+        "video",
+        "camera",
+        "media",
+        "play",
+        "film",
+        "broadcast",
+        "stream"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-balance-scale",
+      "title": "balance scale",
+      "category": "general",
+      "filename": "icons/final/general/balance-scale.svg",
+      "keywords": [
+        "balance",
+        "scale",
+        "justice",
+        "governance",
+        "compliance",
+        "legal",
+        "fairness",
+        "weigh"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "general-download",
+      "title": "download",
+      "category": "general",
+      "filename": "icons/final/general/download.svg",
+      "keywords": [
+        "download",
+        "arrow",
+        "transfer",
+        "fetch",
+        "retrieve",
+        "install",
+        "get"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-earth",
+      "title": "earth",
+      "category": "general",
+      "filename": "icons/final/general/earth.svg",
+      "keywords": [
+        "earth",
+        "globe",
+        "world",
+        "planet",
+        "global",
+        "geography",
+        "international"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "general-empty",
+      "title": "empty",
+      "category": "general",
+      "filename": "icons/final/general/empty.svg",
+      "keywords": [
+        "cube",
+        "box",
+        "empty",
+        "placeholder",
+        "3D",
+        "generic",
+        "container"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-global-knowledge",
+      "title": "global knowledge",
+      "category": "general",
+      "filename": "icons/final/general/global-knowledge.svg",
+      "keywords": [
+        "global",
+        "knowledge",
+        "world",
+        "education",
+        "learning",
+        "globe",
+        "information"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "general-globe",
+      "title": "globe",
+      "category": "general",
+      "filename": "icons/final/general/globe.svg",
+      "keywords": [
+        "globe",
+        "world",
+        "internet",
+        "global",
+        "network",
+        "geographic",
+        "web"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-lesson",
+      "title": "lesson",
+      "category": "general",
+      "filename": "icons/final/general/lesson.svg",
+      "keywords": [
+        "lesson",
+        "teaching",
+        "board",
+        "person",
+        "education",
+        "training",
+        "presentation"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-letter",
+      "title": "letter",
+      "category": "general",
+      "filename": "icons/final/general/letter.svg",
+      "keywords": [
+        "email",
+        "envelope",
+        "letter",
+        "message",
+        "mail",
+        "communication",
+        "inbox"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-letter-alert",
+      "title": "letter with alert",
+      "category": "general",
+      "filename": "icons/final/general/letter-alert.svg",
+      "keywords": [
+        "email",
+        "envelope",
+        "alert",
+        "notification",
+        "message",
+        "warning",
+        "unread"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-light-bulb",
+      "title": "light bulb",
+      "category": "general",
+      "filename": "icons/final/general/light-bulb.svg",
+      "keywords": [
+        "light bulb",
+        "idea",
+        "learning",
+        "checkmark",
+        "innovation",
+        "solution",
+        "bright"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-location",
+      "title": "location",
+      "category": "general",
+      "filename": "icons/final/general/location.svg",
+      "keywords": [
+        "location",
+        "pin",
+        "map",
+        "marker",
+        "place",
+        "geolocation",
+        "position"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "general-message",
+      "title": "message",
+      "category": "general",
+      "filename": "icons/final/general/message.svg",
+      "keywords": [
+        "message",
+        "chat",
+        "bubble",
+        "comment",
+        "communication",
+        "conversation",
+        "talk"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "general-rocket",
+      "title": "rocket",
+      "category": "general",
+      "filename": "icons/final/general/rocket.svg",
+      "keywords": [
+        "rocket",
+        "launch",
+        "startup",
+        "boost",
+        "space",
+        "fast",
+        "growth",
+        "ship"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "general-rosette-check",
+      "title": "rosette badge with check",
+      "category": "general",
+      "filename": "icons/final/general/rosette-check.svg",
+      "keywords": [
+        "badge",
+        "rosette",
+        "award",
+        "checkmark",
+        "certified",
+        "achievement",
+        "verified"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-rosette-star",
+      "title": "rosette badge with star",
+      "category": "general",
+      "filename": "icons/final/general/rosette-star.svg",
+      "keywords": [
+        "badge",
+        "rosette",
+        "award",
+        "star",
+        "rating",
+        "achievement",
+        "featured"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-gauge",
+      "title": "speed",
+      "category": "general",
+      "filename": "icons/final/general/gauge.svg",
+      "keywords": [
+        "gauge",
+        "speedometer",
+        "meter",
+        "performance",
+        "dial",
+        "needle",
+        "measure"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "general-warning",
+      "title": "warning",
+      "category": "general",
+      "filename": "icons/final/general/warning.svg",
+      "keywords": [
+        "warning",
+        "caution",
+        "alert",
+        "danger",
+        "exclamation",
+        "attention",
+        "notice"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "support-customer-support",
+      "title": "customer support",
+      "category": "support",
+      "filename": "icons/final/support/customer-support.svg",
+      "keywords": [
+        "customer",
+        "headset",
+        "support",
+        "help desk",
+        "service",
+        "contact",
+        "call center"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-engineer-support",
+      "title": "engineer support",
+      "category": "support",
+      "filename": "icons/final/support/engineer-support.svg",
+      "keywords": [
+        "engineer",
+        "person",
+        "laptop",
+        "code",
+        "developer",
+        "technical support",
+        "specialist"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-enterprise-support",
+      "title": "enterprise support",
+      "category": "support",
+      "filename": "icons/final/support/enterprise-support.svg",
+      "keywords": [
+        "enterprise",
+        "hand",
+        "briefcase",
+        "building",
+        "business",
+        "corporate",
+        "service"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-financial-management",
+      "title": "financial management",
+      "category": "support",
+      "filename": "icons/final/support/financial-management.svg",
+      "keywords": [
+        "financial",
+        "management",
+        "hand",
+        "dollar",
+        "money",
+        "balance",
+        "service"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-fire-extinguisher",
+      "title": "fire extinguisher",
+      "category": "support",
+      "filename": "icons/final/support/fire-extinguisher.svg",
+      "keywords": [
+        "fire extinguisher",
+        "safety",
+        "protection",
+        "emergency",
+        "security",
+        "hazard",
+        "prevent"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-information-services",
+      "title": "information services",
+      "category": "support",
+      "filename": "icons/final/support/information-services.svg",
+      "keywords": [
+        "information",
+        "services",
+        "gear",
+        "info",
+        "cog",
+        "help",
+        "knowledge"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-managed-solution",
+      "title": "managed solution",
+      "category": "support",
+      "filename": "icons/final/support/managed-solution.svg",
+      "keywords": [
+        "managed",
+        "solution",
+        "hand",
+        "person",
+        "settings",
+        "service",
+        "support"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-platform-support",
+      "title": "platform support",
+      "category": "support",
+      "filename": "icons/final/support/platform-support.svg",
+      "keywords": [
+        "platform",
+        "layers",
+        "diamond",
+        "cube",
+        "stack",
+        "foundation",
+        "infrastructure"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-solution",
+      "title": "solution",
+      "category": "support",
+      "filename": "icons/final/support/solution.svg",
+      "keywords": [
+        "solution",
+        "hand",
+        "lightbulb",
+        "idea",
+        "help",
+        "innovation",
+        "answer"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-cloud-support",
+      "title": "cloud support",
+      "category": "support",
+      "filename": "icons/final/support/cloud-support.svg",
+      "keywords": [
+        "support",
+        "cloud",
+        "hand",
+        "service",
+        "hosting",
+        "managed",
+        "help"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-tooling",
+      "title": "tooling",
+      "category": "support",
+      "filename": "icons/final/support/tooling.svg",
+      "keywords": [
+        "tools",
+        "wrench",
+        "key",
+        "developer",
+        "configuration",
+        "build",
+        "maintenance"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-trustworthy",
+      "title": "trustworthy",
+      "category": "support",
+      "filename": "icons/final/support/trustworthy.svg",
+      "keywords": [
+        "trustworthy",
+        "hand",
+        "checkmark",
+        "trust",
+        "verified",
+        "reliable",
+        "promise"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-user-management",
+      "title": "user management",
+      "category": "support",
+      "filename": "icons/final/support/user-management.svg",
+      "keywords": [
+        "user management",
+        "person",
+        "hand",
+        "manage",
+        "access",
+        "account",
+        "administration"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "support-wrench",
+      "title": "wrench",
+      "category": "support",
+      "filename": "icons/final/support/wrench.svg",
+      "keywords": [
+        "wrench",
+        "tool",
+        "maintenance",
+        "repair",
+        "configure",
+        "operations",
+        "fix"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-cloud",
+      "title": "cloud",
+      "category": "cloud",
+      "filename": "icons/final/cloud/cloud.svg",
+      "keywords": [
+        "cloud",
+        "storage",
+        "hosting",
+        "online",
+        "server",
+        "infrastructure",
+        "service"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-cloud-chip",
+      "title": "cloud with chip",
+      "category": "cloud",
+      "filename": "icons/final/cloud/cloud-chip.svg",
+      "keywords": [
+        "cloud",
+        "chip",
+        "processor",
+        "hardware",
+        "compute",
+        "edge",
+        "silicon"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-cloud-cof",
+      "title": "cloud with CoF",
+      "category": "cloud",
+      "filename": "icons/final/cloud/cloud-cof.svg",
+      "keywords": [
+        "cloud",
+        "node",
+        "pattern",
+        "circular",
+        "network",
+        "connected",
+        "topology"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-cloud-container",
+      "title": "cloud with container",
+      "category": "cloud",
+      "filename": "icons/final/cloud/cloud-container.svg",
+      "keywords": [
+        "cloud",
+        "container",
+        "docker",
+        "kubernetes",
+        "packaging",
+        "deployment",
+        "cube"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-cloud-design",
+      "title": "cloud with design",
+      "category": "cloud",
+      "filename": "icons/final/cloud/cloud-design.svg",
+      "keywords": [
+        "cloud",
+        "design",
+        "pencil",
+        "tool",
+        "creative",
+        "edit",
+        "architect"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-cloud-node",
+      "title": "cloud with node",
+      "category": "cloud",
+      "filename": "icons/final/cloud/cloud-node.svg",
+      "keywords": [
+        "cloud",
+        "node",
+        "network",
+        "connected",
+        "cluster",
+        "topology",
+        "infrastructure"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-cloud-telco",
+      "title": "cloud with telco",
+      "category": "cloud",
+      "filename": "icons/final/cloud/cloud-telco.svg",
+      "keywords": [
+        "cloud",
+        "telco",
+        "wireless",
+        "signal",
+        "telecom",
+        "connectivity",
+        "mobile"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-open-source",
+      "title": "open source",
+      "category": "cloud",
+      "filename": "icons/final/cloud/open-source.svg",
+      "keywords": [
+        "open source",
+        "cloud",
+        "fork",
+        "branch",
+        "community",
+        "collaboration",
+        "arrows"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-private-cloud-1",
+      "title": "private cloud",
+      "category": "cloud",
+      "filename": "icons/final/cloud/private-cloud-1.svg",
+      "keywords": [
+        "cloud",
+        "private",
+        "lock",
+        "secure",
+        "padlock",
+        "restricted",
+        "on-premises"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-private-cloud-2",
+      "title": "private cloud variant",
+      "category": "cloud",
+      "filename": "icons/final/cloud/private-cloud-2.svg",
+      "keywords": [
+        "cloud",
+        "private",
+        "lock",
+        "secure",
+        "padlock",
+        "restricted",
+        "on-premises"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-public-cloud",
+      "title": "public cloud",
+      "category": "cloud",
+      "filename": "icons/final/cloud/public-cloud.svg",
+      "keywords": [
+        "cloud",
+        "public",
+        "upload",
+        "accessible",
+        "open",
+        "internet",
+        "service"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "finance-bar-chart-cost",
+      "title": "bar chart with cost",
+      "category": "finance",
+      "filename": "icons/final/finance/bar-chart-cost.svg",
+      "keywords": [
+        "bar chart",
+        "graph",
+        "analytics",
+        "cost",
+        "dollar sign",
+        "magnifying glass",
+        "finance"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "finance-business-acceleration",
+      "title": "business acceleration",
+      "category": "finance",
+      "filename": "icons/final/finance/business-acceleration.svg",
+      "keywords": [
+        "business",
+        "acceleration",
+        "growth",
+        "speed",
+        "chart",
+        "increase",
+        "momentum",
+        "scale"
+      ],
+      "created_at": "2026-07-27"
+    },
+    {
+      "id": "finance-finance",
+      "title": "finance",
+      "category": "finance",
+      "filename": "icons/final/finance/finance.svg",
+      "keywords": [
+        "finance",
+        "ledger",
+        "book",
+        "bar chart",
+        "dollar",
+        "accounting",
+        "budget"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "finance-financial-data",
+      "title": "financial data",
+      "category": "finance",
+      "filename": "icons/final/finance/financial-data.svg",
+      "keywords": [
+        "financial",
+        "data",
+        "chart",
+        "trend",
+        "dollar",
+        "graph",
+        "analytics"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "finance-line-chart-commerce",
+      "title": "line chart with commerce",
+      "category": "finance",
+      "filename": "icons/final/finance/line-chart-commerce.svg",
+      "keywords": [
+        "line chart",
+        "trend",
+        "analytics",
+        "commerce",
+        "magnifying glass",
+        "revenue",
+        "sales"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "finance-line-chart-cost",
+      "title": "line chart with cost",
+      "category": "finance",
+      "filename": "icons/final/finance/line-chart-cost.svg",
+      "keywords": [
+        "line chart",
+        "trend",
+        "analytics",
+        "cost",
+        "dollar sign",
+        "magnifying glass",
+        "finance"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "finance-piggy-bank",
+      "title": "piggy bank",
+      "category": "finance",
+      "filename": "icons/final/finance/piggy-bank.svg",
+      "keywords": [
+        "piggy bank",
+        "savings",
+        "money",
+        "coin",
+        "dollar",
+        "finance",
+        "budget"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "finance-shopping-cart",
+      "title": "shopping cart",
+      "category": "finance",
+      "filename": "icons/final/finance/shopping-cart.svg",
+      "keywords": [
+        "shopping cart",
+        "purchase",
+        "e-commerce",
+        "buy",
+        "items",
+        "checkout",
+        "retail"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-battery",
+      "title": "battery",
+      "category": "hardware",
+      "filename": "icons/final/hardware/battery.svg",
+      "keywords": [
+        "battery",
+        "power",
+        "energy",
+        "lightning bolt",
+        "charge",
+        "hardware",
+        "device"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-certified-hardware",
+      "title": "certified hardware",
+      "category": "hardware",
+      "filename": "icons/final/hardware/certified-hardware.svg",
+      "keywords": [
+        "certified",
+        "hardware",
+        "circuit board",
+        "checkmark",
+        "verified",
+        "approved",
+        "quality"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-chip-1",
+      "title": "chip",
+      "category": "hardware",
+      "filename": "icons/final/hardware/chip-1.svg",
+      "keywords": [
+        "chip",
+        "processor",
+        "silicon",
+        "hardware",
+        "microchip",
+        "compute",
+        "electronics"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-chip-2",
+      "title": "chip variant",
+      "category": "hardware",
+      "filename": "icons/final/hardware/chip-2.svg",
+      "keywords": [
+        "chip",
+        "processor",
+        "silicon",
+        "hardware",
+        "microchip",
+        "compute",
+        "electronics"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-cpu",
+      "title": "cpu",
+      "category": "hardware",
+      "filename": "icons/final/hardware/cpu.svg",
+      "keywords": [
+        "CPU",
+        "processor",
+        "hardware",
+        "compute",
+        "chip",
+        "core",
+        "silicon"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-data",
+      "title": "data",
+      "category": "hardware",
+      "filename": "icons/final/hardware/data.svg",
+      "keywords": [
+        "database",
+        "cylinder",
+        "storage",
+        "data",
+        "stack",
+        "repository",
+        "layers"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-desktop-monitor",
+      "title": "desktop monitor",
+      "category": "hardware",
+      "filename": "icons/final/hardware/desktop-monitor.svg",
+      "keywords": [
+        "monitor",
+        "desktop",
+        "screen",
+        "display",
+        "hardware",
+        "computer",
+        "workstation"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-gateway",
+      "title": "gateway",
+      "category": "hardware",
+      "filename": "icons/final/hardware/gateway.svg",
+      "keywords": [
+        "gateway",
+        "router",
+        "network",
+        "port",
+        "connectivity",
+        "infrastructure",
+        "access"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-keyboard",
+      "title": "keyboard",
+      "category": "hardware",
+      "filename": "icons/final/hardware/keyboard.svg",
+      "keywords": [
+        "keyboard",
+        "keys",
+        "typing",
+        "input",
+        "computer",
+        "hardware",
+        "peripheral"
+      ],
+      "created_at": "2026-11-17"
+    },
+    {
+      "id": "hardware-laptop",
+      "title": "laptop",
+      "category": "hardware",
+      "filename": "icons/final/hardware/laptop.svg",
+      "keywords": [
+        "laptop",
+        "computer",
+        "portable",
+        "notebook",
+        "hardware",
+        "device",
+        "mobile"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-laptop-lock",
+      "title": "laptop lock",
+      "category": "hardware",
+      "filename": "icons/final/hardware/laptop-lock.svg",
+      "keywords": [
+        "laptop",
+        "lock",
+        "secure",
+        "device",
+        "protection",
+        "security",
+        "encrypted"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-laptop-code",
+      "title": "laptop with code",
+      "category": "hardware",
+      "filename": "icons/final/hardware/laptop-code.svg",
+      "keywords": [
+        "laptop",
+        "code",
+        "developer",
+        "programming",
+        "brackets",
+        "software",
+        "engineering"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-laptop-window",
+      "title": "laptop with window",
+      "category": "hardware",
+      "filename": "icons/final/hardware/laptop-window.svg",
+      "keywords": [
+        "laptop",
+        "window",
+        "UI",
+        "interface",
+        "application",
+        "screen",
+        "frontend"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-memory",
+      "title": "memory",
+      "category": "hardware",
+      "filename": "icons/final/hardware/memory.svg",
+      "keywords": [
+        "memory",
+        "card",
+        "storage",
+        "module",
+        "hardware",
+        "flash",
+        "data"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-mobile",
+      "title": "mobile",
+      "category": "hardware",
+      "filename": "icons/final/hardware/mobile.svg",
+      "keywords": [
+        "mobile",
+        "phone",
+        "smartphone",
+        "device",
+        "hardware",
+        "portable",
+        "cellular"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-ram",
+      "title": "ram",
+      "category": "hardware",
+      "filename": "icons/final/hardware/ram.svg",
+      "keywords": [
+        "RAM",
+        "memory",
+        "hardware",
+        "module",
+        "stick",
+        "DIMM",
+        "compute"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-sd-card",
+      "title": "sd card",
+      "category": "hardware",
+      "filename": "icons/final/hardware/sd-card.svg",
+      "keywords": [
+        "SD card",
+        "storage",
+        "memory card",
+        "flash",
+        "portable",
+        "hardware",
+        "media"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-server",
+      "title": "server",
+      "category": "hardware",
+      "filename": "icons/final/hardware/server.svg",
+      "keywords": [
+        "server",
+        "rack",
+        "hardware",
+        "datacenter",
+        "infrastructure",
+        "compute",
+        "hosting"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-usb",
+      "title": "usb",
+      "category": "hardware",
+      "filename": "icons/final/hardware/usb.svg",
+      "keywords": [
+        "USB",
+        "connector",
+        "port",
+        "peripheral",
+        "hardware",
+        "interface",
+        "plug"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "hardware-virtual-machine",
+      "title": "virtual machine",
+      "category": "hardware",
+      "filename": "icons/final/hardware/virtual-machine.svg",
+      "keywords": [
+        "virtual machine",
+        "VM",
+        "server",
+        "cloud",
+        "hypervisor",
+        "rack",
+        "virtualization"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "iot-automotive",
+      "title": "automotive",
+      "category": "IoT",
+      "filename": "icons/final/iot/automotive.svg",
+      "keywords": [
+        "automotive",
+        "vehicle",
+        "car",
+        "sensor",
+        "IoT",
+        "connected",
+        "radar"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "iot-autonomous-vehicle",
+      "title": "autonomous vehicle",
+      "category": "IoT",
+      "filename": "icons/final/iot/autonomous-vehicle.svg",
+      "keywords": [
+        "autonomous",
+        "vehicle",
+        "self-driving",
+        "sensor",
+        "IoT",
+        "connected",
+        "WiFi"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "iot-drone",
+      "title": "drone",
+      "category": "IoT",
+      "filename": "icons/final/iot/drone.svg",
+      "keywords": [
+        "drone",
+        "UAV",
+        "aerial",
+        "IoT",
+        "propellers",
+        "flying",
+        "connected"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "iot-lifecycle",
+      "title": "lifecycle",
+      "category": "IoT",
+      "filename": "icons/final/iot/lifecycle.svg",
+      "keywords": [
+        "lifecycle",
+        "cycle",
+        "IoT",
+        "circular",
+        "renewal",
+        "nodes",
+        "wireless signal"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "iot-robot",
+      "title": "robot",
+      "category": "IoT",
+      "filename": "icons/final/iot/robot.svg",
+      "keywords": [
+        "robot",
+        "IoT",
+        "connected device",
+        "sensor",
+        "wireless",
+        "hardware",
+        "automation"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "iot-robot-arm",
+      "title": "robot arm",
+      "category": "IoT",
+      "filename": "icons/final/iot/robot-arm.svg",
+      "keywords": [
+        "robot arm",
+        "robotic",
+        "automation",
+        "IoT",
+        "manipulator",
+        "industrial",
+        "mechanical"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "industry-city",
+      "title": "city",
+      "category": "industry",
+      "filename": "icons/final/industry/city.svg",
+      "keywords": [
+        "city",
+        "skyline",
+        "urban",
+        "buildings",
+        "smart city",
+        "infrastructure",
+        "metropolitan"
+      ],
+      "created_at": "2026-05-06"
+    },
+    {
+      "id": "industry-factory",
+      "title": "factory",
+      "category": "industry",
+      "filename": "icons/final/industry/factory.svg",
+      "keywords": [
+        "factory",
+        "industrial",
+        "manufacturing",
+        "building",
+        "chimney",
+        "production",
+        "plant"
+      ],
+      "created_at": "2026-05-06"
+    }
+  ]
+}

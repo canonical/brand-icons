@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e95420" />
+    <meta name="description" content="Browse Canonical brand icons and download SVGs or transparent PNGs." />
+    <title>Brand icons | Canonical</title>
+    <link rel="stylesheet" href="/src/style.scss" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="p-link--skip" href="#main-content">Skip to content</a>
+    <header class="p-navigation is-dark">
+      <div class="p-navigation__row">
+        <div class="p-navigation__banner">
+          <div class="p-navigation__tagged-logo">
+            <a class="p-navigation__link" href="./" aria-label="Brand icons home">
+              <span class="p-navigation__logo-tag"><i class="p-icon--circle-of-friends is-dark" aria-hidden="true"></i></span>
+              <span class="p-navigation__logo-title">Brand</span>
+            </a>
+          </div>
+        </div>
+        <nav class="p-navigation__nav" aria-label="Library">
+          <ul class="p-navigation__items"><li class="p-navigation__item is-selected"><a class="p-navigation__link" href="./" aria-current="page">Brand icons</a></li></ul>
+        </nav>
+      </div>
+    </header>
+    <div class="row app-shell">
+      <aside class="col-2 col-medium-6 col-small-4">
+        <nav class="p-side-navigation is-drawer-hidden" id="category-navigation" aria-label="Categories">
+          <button class="p-side-navigation__toggle" id="open-categories" aria-controls="category-drawer" aria-expanded="false">Categories</button>
+          <div class="p-side-navigation__overlay" id="category-overlay"></div>
+          <div class="p-side-navigation__drawer" id="category-drawer">
+            <div class="p-side-navigation__drawer-header"><button class="p-side-navigation__toggle--in-drawer" id="close-categories" aria-controls="category-drawer" aria-expanded="false">Close categories</button></div>
+            <h2 class="p-side-navigation__heading">Categories</h2>
+            <ul class="p-side-navigation__list" id="categories"></ul>
+          </div>
+        </nav>
+      </aside>
+      <div class="col-10 col-medium-6 col-small-4 browser-workspace" id="browser-workspace">
+      <main id="main-content">
+        <div class="page-heading"><h1>Brand icons</h1></div>
+        <form class="p-search-box" id="search-form" role="search">
+          <label class="u-off-screen" for="search">Search icons</label>
+          <input class="p-search-box__input" id="search" name="search" type="search" placeholder="Search by name or keyword" autocomplete="off" />
+          <button class="p-search-box__reset" type="reset" title="Clear search"><i class="p-icon--close">Clear search</i></button>
+          <button class="p-search-box__button" type="submit" title="Search"><i class="p-icon--search">Search</i></button>
+        </form>
+        <hr class="p-rule" />
+        <div class="results-toolbar">
+          <div><h2 class="p-heading--4 u-no-margin--bottom" id="category-title">All icons</h2><span class="u-text--muted" id="result-count" aria-live="polite"></span></div>
+          <div><label class="u-off-screen" for="sort">Sort icons</label><select id="sort"><option value="asc">Name A–Z</option><option value="desc">Name Z–A</option></select></div>
+        </div>
+        <div id="icon-grid" class="icon-grid" aria-label="Icons"></div>
+        <div id="empty-state" class="p-strip u-align--center" hidden><h3 class="p-heading--4">No icons found</h3><p>Try a different name or keyword.</p><button id="reset-filters" class="p-button">Reset filters</button></div>
+        <footer class="p-strip is-shallow"><hr class="p-rule" /><p class="p-text--small u-text--muted" id="visible-count"></p></footer>
+      </main>
+      <div class="detail-shell" id="detail-shell" hidden>
+        <aside class="p-panel details" aria-labelledby="detail-name" id="details" tabindex="-1">
+          <header class="p-panel__header is-sticky detail-header">
+            <h2 class="p-panel__title" id="detail-name"></h2>
+            <div class="p-panel__controls detail-header-actions">
+              <button class="p-button--base has-icon" id="reset-details" title="Reset options" aria-label="Reset options"><i class="p-icon--restart" aria-hidden="true"></i></button>
+              <button class="p-button--base has-icon" id="close-details" title="Close panel" aria-label="Close selected icon panel"><i class="p-icon--close" aria-hidden="true"></i></button>
+            </div>
+          </header>
+          <div class="p-panel__content detail-content">
+            <div class="detail-editor">
+              <div class="p-card detail-preview-frame">
+                <div id="detail-preview" class="p-strip is-shallow detail-preview"></div>
+              </div>
+              <div class="detail-options">
+                <label for="scales">Size</label>
+                <select id="scales" aria-label="PNG size"></select>
+                <label for="variants">Color</label>
+                <select id="variants" aria-label="Color variant"></select>
+                <p class="p-text--small u-text--muted u-no-margin--bottom" id="png-size"></p>
+              </div>
+            </div>
+            <div class="detail-downloads">
+              <button id="download-svg" class="p-button--positive u-has-icon" title="Download SVG"><i class="p-icon--begin-downloading is-dark" aria-hidden="true"></i><span>SVG</span></button>
+              <button id="download-png" class="p-button--positive u-has-icon" title="Download PNG"><i class="p-icon--begin-downloading is-dark" aria-hidden="true"></i><span>PNG</span></button>
+              <button id="copy-svg" class="p-button detail-copy u-has-icon" title="Copy SVG code"><i class="p-icon--copy" aria-hidden="true"></i><span>Copy SVG code</span></button>
+            </div>
+            <section class="detail-category" aria-labelledby="detail-category-title">
+              <h3 class="p-heading--5" id="detail-category-title">Category</h3>
+              <button type="button" class="p-chip is-inline" id="detail-category"><span class="p-chip__value" id="detail-category-name"></span></button>
+            </section>
+            <section class="detail-keywords" id="detail-keywords" aria-labelledby="detail-keywords-title">
+              <h3 class="p-heading--5" id="detail-keywords-title">Keywords</h3>
+              <ul class="p-inline-list u-no-margin--bottom" id="keyword-list"></ul>
+            </section>
+          </div>
+        </aside>
+      </div>
+      </div>
+    </div>
+    <div id="toast" class="p-notification--positive app-notification" role="status" aria-live="polite" hidden><div class="p-notification__content"><p class="p-notification__message" id="toast-message"></p><button class="p-notification__close" id="close-toast" aria-label="Dismiss notification">Close</button></div></div>
+  </body>
+</html>
