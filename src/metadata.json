@@ -1928,6 +1928,22 @@
       "created_at": "2026-05-06"
     },
     {
+      "id": "cloud-multi-cloud",
+      "title": "multi-cloud",
+      "category": "cloud",
+      "filename": "icons/final/cloud/multi-cloud.svg",
+      "keywords": [
+        "multi-cloud",
+        "cloud",
+        "providers",
+        "hybrid",
+        "network",
+        "connected",
+        "infrastructure"
+      ],
+      "created_at": "2026-12-16"
+    },
+    {
       "id": "cloud-open-source",
       "title": "open source",
       "category": "cloud",
