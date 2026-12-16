@@ -1335,6 +1335,22 @@
       "created_at": "2026-07-27"
     },
     {
+      "id": "general-briefcase",
+      "title": "briefcase",
+      "category": "general",
+      "filename": "icons/final/general/briefcase.svg",
+      "keywords": [
+        "briefcase",
+        "business",
+        "work",
+        "job",
+        "professional",
+        "portfolio",
+        "case"
+      ],
+      "created_at": "2026-12-16"
+    },
+    {
       "id": "general-download",
       "title": "download",
       "category": "general",
@@ -1926,6 +1942,22 @@
         "mobile"
       ],
       "created_at": "2026-05-06"
+    },
+    {
+      "id": "cloud-multi-cloud",
+      "title": "multi cloud",
+      "category": "cloud",
+      "filename": "icons/final/cloud/multi-cloud.svg",
+      "keywords": [
+        "cloud",
+        "multi cloud",
+        "hybrid",
+        "network",
+        "connected",
+        "infrastructure",
+        "provider"
+      ],
+      "created_at": "2026-12-16"
     },
     {
       "id": "cloud-open-source",
